@@ -3,7 +3,7 @@
 - **Comandante**: Kangee, Sky Warden
 - **Identidad de color**: Azorius (WU)
 - **Moxfield**: https://moxfield.com/decks/XIu8CqNR5EOCjc6Qo3Tzbg
-- **Última actualización en Moxfield**: 2026-11-14
+- **Última actualización en Moxfield**: 2026-12-12
 - **Bracket / Power Level**: *(Por definir)*
 - **Presupuesto para mejoras**: *(Por definir)*
 
