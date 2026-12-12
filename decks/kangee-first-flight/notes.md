@@ -7,8 +7,10 @@
 - **Bracket / Power Level**: *(Por definir)*
 - **Presupuesto para mejoras**: *(Por definir)*
 
-## Estrategia y plan de victoria
-*(Por completar)*
+## Arquetipo, estrategia y plan de victoria
+- **Arquetipo**: Flying Tribal / Go-Wide Combat Tempo (Azorius Flyers).
+- **Estrategia**: Desplegar rápidamente criaturas evasivas con *flying* aprovechando reductores de coste (`Warden of Evos Isle`, `Watcher of the Spheres`, `Momo, Friendly Flier`, `Geist of Saint Thalia`) y generadores de fichas voladoras (`Emeria Angel`, `Skycat Sovereign`, `Faerie Formation`, `Sharding Sphinx`), sosteniendo la presión con interacción barata (`Swords to Plowshares`, `Path to Exile`, `Counterspell`, `Absorb`, `Negate`, `Spider-Man No More`, `Time Wipe`) y motores de robo por daño de combate (`Bident of Thassa`, `Reconnaissance Mission`, `Tide Skimmer`, `Windreader Sphinx`, `Staggering Insight`, `Lyra, Tolarian Archangel`).
+- **Plan de victoria**: Presión aérea constante rematada mediante *anthems* globales (`Empyrean Eagle`, `Favorable Winds`, `Gravitational Shift`, `Thunderclap Wyvern`, `Steel-Plume Marshal`, `Kangee's Lieutenant`, `Air Nomad Legacy`), el bono `+2/+0` de `Kangee, Sky Warden` al atacar, turnos adicionales con `Medomai the Ageless`, *double strike* con `True Conviction` y trucos de combate como `Rally of Wings`.
 
 ## Considering / Wishlist
 *(Sin cartas anotadas)*
